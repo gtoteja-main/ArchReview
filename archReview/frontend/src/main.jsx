@@ -76,7 +76,6 @@ function App({ path }) {
             <a href="/review" aria-current={path === '/review' ? 'page' : undefined}>Document review</a>
             <a href="/standards" aria-current={path === '/standards' ? 'page' : undefined}>Standards</a>
             <a href="/performance" aria-current={path === '/performance' ? 'page' : undefined}>Performance</a>
-            <a href="https://github.com/gtoteja-main/ArchReview">GitHub ↗</a>
           </nav>
         </div>
       </header>
