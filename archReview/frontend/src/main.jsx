@@ -28,7 +28,7 @@ function HomePage() {
       <section className="hero" aria-labelledby="page-title">
         <div className="shell hero-content">
           <div>
-            <h1 id="page-title">AI Architecture Governance Assistant</h1>
+            <h1 id="page-title">AI Architecture Governance</h1>
             <p>Review solution design documents against applicable architecture policies. Bring approved standards together, identify missing evidence, and give architects a consistent basis for review.</p>
             <div className="hero-actions">
               <a className="primary-link" href="/review">Start a document review <span aria-hidden="true">→</span></a>
