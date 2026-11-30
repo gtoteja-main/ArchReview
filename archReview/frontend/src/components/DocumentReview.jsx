@@ -59,9 +59,7 @@ export default function DocumentReview({ apiBaseUrl }) {
     }
   }
 
-  function upload(event) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
+  function upload(data) {
     if (!data.get('as_of')) data.delete('as_of');
     run(() => requestReview(endpoint, {
       method: 'POST', body: data, signal: AbortSignal.timeout(230000),
