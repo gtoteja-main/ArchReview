@@ -131,7 +131,7 @@ export default function DocumentReview({ apiBaseUrl }) {
     <section id="document-review" className="shell review-section document-review" aria-labelledby="document-review-title">
       <h1 id="document-review-title">Review against governance standards</h1>
       <ReviewProgress review={review} />
-      {!review && <p>Upload a design to check every applicable rule. The review searches relevant passages first and checks the full design for rules still missing a verified quote.</p>}
+      {!review && <p>Upload a design below.</p>}
       {!review && <UploadPanel busy={busy} onSubmit={upload} />}
       {!decisionPending && busy && <p role="status">Processing review…</p>}
       {!decisionPending && error && <p className="sample-error" role="alert">{error}</p>}
