@@ -36,7 +36,7 @@ function HomePage() {
             </div>
           </div>
           <aside className="review-brief" aria-labelledby="brief-title">
-            <h2 id="brief-title">Why reviews need support</h2>
+            <h2 id="brief-title">Architecture Governance Review - why is it helpful?</h2>
             <ul>
               <li>Architecture policies often exist in scattered artifacts.</li>
               <li>Development teams don’t always know which policies apply to their proposed solution.</li>
