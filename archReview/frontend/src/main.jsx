@@ -71,7 +71,7 @@ function App({ path }) {
     <>
       <header className="site-header">
         <div className="shell header-content">
-          <a className="brand" href="/">AIArchGovAsst</a>
+          <a className="brand" href="/">ArchitectureRevAI</a>
           <nav aria-label="Main navigation">
             <a href="/review" aria-current={path === '/review' ? 'page' : undefined}>Document review</a>
             <a href="/standards" aria-current={path === '/standards' ? 'page' : undefined}>Standards</a>
